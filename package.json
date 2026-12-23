@@ -28,7 +28,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/curlycodelabs/config.git"
+    "url": "git+https://github.com/curlystudio/config.git"
   },
   "engines": {
     "node": ">=26"
