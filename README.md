@@ -1,6 +1,6 @@
-# @curlycode/config
+# @curlystudio/config
 
-[![npm](https://img.shields.io/npm/v/@curlycode/config)](https://www.npmjs.com/package/@curlycode/config)
+[![npm](https://img.shields.io/npm/v/@curlystudio/config)](https://www.npmjs.com/package/@curlystudio/config)
 
 Reusable ESLint and Prettier configuration for TypeScript and React projects.
 
@@ -13,7 +13,7 @@ Reusable ESLint and Prettier configuration for TypeScript and React projects.
 ## Installation
 
 ```bash
-npm install --save-dev @curlycode/config eslint typescript
+npm install --save-dev @curlystudio/config eslint typescript
 ```
 
 ## Usage
@@ -23,7 +23,7 @@ npm install --save-dev @curlycode/config eslint typescript
 Create an `eslint.config.js` in your project root:
 
 ```javascript
-import { eslintConfig } from "@curlycode/config";
+import { eslintConfig } from "@curlystudio/config";
 
 export default eslintConfig;
 ```
@@ -31,7 +31,7 @@ export default eslintConfig;
 Or extend it:
 
 ```javascript
-import { eslintConfig } from "@curlycode/config";
+import { eslintConfig } from "@curlystudio/config";
 
 export default [
   ...eslintConfig,
@@ -48,7 +48,7 @@ export default [
 Create a `prettier.config.js` in your project root:
 
 ```javascript
-import { prettierConfig } from "@curlycode/config";
+import { prettierConfig } from "@curlystudio/config";
 
 export default prettierConfig;
 ```
@@ -56,7 +56,7 @@ export default prettierConfig;
 Or extend it:
 
 ```javascript
-import { prettierConfig } from "@curlycode/config";
+import { prettierConfig } from "@curlystudio/config";
 
 export default {
   ...prettierConfig,
@@ -67,7 +67,7 @@ export default {
 Every `no-restricted-syntax` selector of the package is exported as `restrictedSyntax`. A project that sets `no-restricted-syntax` replaces the whole list, so spread it to keep the shared selectors:
 
 ```javascript
-import { eslintConfig, restrictedSyntax } from "@curlycode/config";
+import { eslintConfig, restrictedSyntax } from "@curlystudio/config";
 
 export default [
   ...eslintConfig,
