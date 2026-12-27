@@ -15,7 +15,7 @@ import unusedImports from 'eslint-plugin-unused-imports';
 import globals from 'globals';
 import tseslint from 'typescript-eslint';
 
-import { miskounePlugin } from './plugin.js';
+import { curlystudioPlugin } from './plugin.js';
 import { restrictedSyntax } from './restricted-syntax.js';
 
 const SOURCE_FILES = '**/*.{js,mjs,cjs,ts,mts,cts,jsx,tsx}';
@@ -31,7 +31,7 @@ export const eslintConfig: Linter.Config[] = defineConfig([
     plugins: {
       '@stylistic': stylistic,
       'check-file': checkFile,
-      miskoune: miskounePlugin,
+      curlystudio: curlystudioPlugin,
       unicorn,
       'unused-imports': unusedImports,
     },
@@ -110,7 +110,7 @@ export const eslintConfig: Linter.Config[] = defineConfig([
       ],
       curly: ['error', 'all'],
       'import-x/no-default-export': 'error',
-      'miskoune/no-comments': 'error',
+      'curlystudio/no-comments': 'error',
       'no-else-return': ['error', { allowElseIf: false }],
       'no-implicit-coercion': [
         'error',
@@ -137,8 +137,8 @@ export const eslintConfig: Linter.Config[] = defineConfig([
   {
     files: ['**/*.{jsx,tsx}'],
     rules: {
-      'miskoune/one-component-per-file': 'error',
-      'miskoune/props-interface-name': 'error',
+      'curlystudio/one-component-per-file': 'error',
+      'curlystudio/props-interface-name': 'error',
     },
   },
   {

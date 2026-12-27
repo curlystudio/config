@@ -10,7 +10,7 @@ const rules = {
   'props-interface-name': propsInterfaceName,
 };
 
-export const miskounePlugin: ESLint.Plugin = {
-  meta: { name: '@miskoune/eslint-plugin' },
+export const curlystudioPlugin: ESLint.Plugin = {
+  meta: { name: '@curlystudio/eslint-plugin' },
   rules: rules as unknown as ESLint.Plugin['rules'],
 };
